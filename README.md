@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Sunnat%20Toxtaqulov&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Frontend%20Developer%20%E2%80%A2%20Uzbekistan&descAlignY=58" width="100%" alt="Sunnat , Frontend Developer" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=200&section=header&text=Sunnat%20v&fontSize=44&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Frontend%20Developer%20%E2%80%A2%20Uzbekistan&descAlignY=58" width="100%" alt="Sunnat , Frontend Developer" />
 
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&center=true&vCenter=true&width=600&lines=I+build+fast%2C+responsive+web+interfaces;React+%E2%80%A2+Redux+%E2%80%A2+Zustand+%E2%80%A2+Tailwind+CSS;Turning+business+problems+into+products" alt="Typing introduction" />
 
