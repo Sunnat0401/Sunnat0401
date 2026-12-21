@@ -55,11 +55,7 @@ Car rental website that I am currently working on.
 ## 🐍 Contributions
 
 <div align="center">
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="github-snake-dark.svg" />
-  <source media="(prefers-color-scheme: light)" srcset="github-snake.svg" />
-  <img alt="github-snake" src="github-snake.svg" />
-</picture>
+  <img src="https://raw.githubusercontent.com/Sunnat0401/Sunnat0401/output/ocean.gif" width="100%" alt="Contribution snake" />
 </div>
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12&height=100&section=footer" width="100%" alt="" />
